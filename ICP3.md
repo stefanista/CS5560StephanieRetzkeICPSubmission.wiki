@@ -20,4 +20,4 @@ World Net Output
 ![](https://github.com/stefanista/CS5560StephanieRetzkeICPSubmission/blob/master/ICP3KDM/WorldNetConsole.JPG)
 
 
-In this example taken from the file "special:especial,exceptional,extra,extraordinary,limited,particular,peculiar,primary,specialised,specialized"
+In this example taken from the file "special:especial,exceptional,extra,extraordinary,limited,particular,peculiar,primary,specialised,specialized" the word "special" was gathered from one of the abstracts. It then lists all of the synonyms for that word. Oddly enough it includes "especial" which is "special" in Spanish.
